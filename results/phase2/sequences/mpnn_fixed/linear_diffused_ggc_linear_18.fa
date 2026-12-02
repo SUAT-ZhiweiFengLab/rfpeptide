@@ -1,0 +1,18 @@
+>linear_diffused_ggc_linear_18, score=3.4533, global_score=2.0647, fixed_chains=['B'], designed_chains=['A'], model_name=v_48_020, git_hash=8907e6671bfbfc92303b5f79c4b5e6ce47cdef57, seed=37
+GGCGGGGGGGGGGGGGGGGGGGGGC
+>T=0.1, sample=1, score=1.1999, global_score=1.7081, seq_recovery=0.0476
+GGCEEEILEEGEELEKEMEELEAEC
+>T=0.1, sample=2, score=1.1123, global_score=1.7380, seq_recovery=0.0476
+GGCEEEILKVGEELEKLMAELEAEC
+>T=0.1, sample=3, score=1.0875, global_score=1.7198, seq_recovery=0.0476
+GGCEEEIIKVGEELEKLMEELEEEC
+>T=0.1, sample=4, score=1.0583, global_score=1.7288, seq_recovery=0.0476
+GGCIEEIEKVGEELEELMRELEEEC
+>T=0.1, sample=5, score=1.1055, global_score=1.7359, seq_recovery=0.0476
+GGCEEEILEVGEELEELMEELEEEC
+>T=0.1, sample=6, score=1.1565, global_score=1.7753, seq_recovery=0.0476
+GGCIEEIEKVGKELEELMQKLLEEC
+>T=0.1, sample=7, score=1.1704, global_score=1.7309, seq_recovery=0.0476
+GGCEEEIIKEGEELLKEMEELEAEC
+>T=0.1, sample=8, score=1.1465, global_score=1.7374, seq_recovery=0.0476
+GGCLEEIEEEGKELEELMEELEEEC

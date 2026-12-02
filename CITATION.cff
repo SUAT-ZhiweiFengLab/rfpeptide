@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "RFpeptides Release: GABARAP-targeted GGC+N+C template macrocyclic peptide design and all-atom disulfide validation pipeline"
+version: 0.1.0
+date-released: 2026-12-02
+license: MIT
+repository-code: "https://github.com/SUAT-ZhiweiFengLab/rfpeptide"
+abstract: >-
+  A three-stage pipeline: RFdiffusion generates macrocyclic peptide backbones
+  (NOT PepDiffusion), ProteinMPNN designs sequences on the fixed backbones,
+  and OpenMM performs downstream all-atom side-chain reconstruction and
+  disulfide-bond geometry validation (OpenMM is a downstream physics validation
+  step and does not participate in diffusion generation).
+authors:
+  - family-names: "SUAT-ZhiweiFengLab"
+    given-names: ""
+    affiliation: "Shenzhen University of Advanced Technology"
+references:
+  - type: article
+    title: "De novo design of protein structure and function with RFdiffusion"
+    authors:
+      - family-names: "Watson"
+        given-names: "Joseph L."
+      - family-names: "Juergens"
+        given-names: "David"
+      - family-names: "Bennett"
+        given-names: "Nathaniel R."
+    journal: "Nature"
+    year: 2023
+    volume: 620
+    start: 1089
+    end: 1100
+    doi: "10.1038/s41586-023-06415-8"
+  - type: article
+    title: "Robust deep learning-based protein sequence design using ProteinMPNN"
+    authors:
+      - family-names: "Dauparas"
+        given-names: "Justas"
+      - family-names: "Anishchenko"
+        given-names: "Ivan"
+      - family-names: "Bennett"
+        given-names: "Nathaniel R."
+    journal: "Science"
+    year: 2022
+    volume: 378
+    issue: 6615
+    start: 49
+    end: 56
+    doi: "10.1126/science.add2187"
+# NOTE: authors 段与 repository-code 已按发布方信息填写；如有变更请同步更新。

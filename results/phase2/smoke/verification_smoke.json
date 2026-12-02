@@ -1,0 +1,39 @@
+{
+  "input_dir": "/home/jilinan/rfpeptides-baseline/outputs/smoke",
+  "n_designs": 1,
+  "n_all_passed": 1,
+  "rows": [
+    {
+      "stem": "diffused_binder_cyclic_0",
+      "pdb_bytes": 35108,
+      "trb_bytes": 40532,
+      "device": "NVIDIA RTX 5880 Ada Generation",
+      "plddt_shape": "50x131",
+      "plddt_final_mean": 0.996,
+      "plddt_final_min": 0.9531,
+      "plddt_final_max": 1.0,
+      "runtime_sec": 28.44,
+      "cyclic": true,
+      "cyc_chains": "a",
+      "n_hotspots": 6,
+      "hotspots": "A51;A52;A50;A48;A62;A65",
+      "input_pdb": "/home/jilinan/rfpeptides-baseline/repos/RFdiffusion/examples/input_pdbs/7zkr_GABARAP.pdb",
+      "contigs": "['12-18 A3-117/0']",
+      "chains": "AB",
+      "n_chains": 2,
+      "design_chain": "A",
+      "design_len": 16,
+      "receptor_chain": "B",
+      "receptor_len": 115,
+      "ca_terminal_dist": 3.774,
+      "n_ca_total": 131,
+      "resnames_per_chain": "A:GLY|B:ALA,ARG,ASN,ASP,GLN,GLU,GLY,HIS,ILE,LEU,LYS,MET,PHE,PRO,SER,THR,TYR,VAL",
+      "design_resnames": "GLY",
+      "receptor_n_resname_types": 18,
+      "checks_passed": 15,
+      "checks_total": 15,
+      "all_passed": true,
+      "failed_checks": ""
+    }
+  ]
+}

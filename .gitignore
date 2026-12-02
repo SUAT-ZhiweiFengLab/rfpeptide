@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# 上游仓库与权重（不随包分发）
+repos/
+weights/
+*.pt
+*.pth
+*.ckpt
+
+# 运行产物
+outputs/
+runs/
+/logs/
+results/*.tmp
+
+# 结构文件：默认忽略，仅保留代表结构
+*.pdb
+!examples/structures/*.pdb
+
+# 归档
+*.tar.gz
+*.zip
+
+# 系统/编辑器
+.DS_Store
+.idea/
+.vscode/
+*.swp

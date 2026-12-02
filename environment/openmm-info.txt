@@ -1,0 +1,45 @@
+{
+  "generated_at_utc": "2026-11-23T04:24:06Z",
+  "host": "workstation",
+  "backend": "openmm",
+  "env_name": "rfpeptides_pyrosetta",
+  "env_path": "/home/jilinan/miniforge3/envs/rfpeptides_pyrosetta",
+  "python_version": "3.10.22",
+  "openmm_version": "8.6.0.dev-c6173db",
+  "openmm_full_version": "8.6.0.dev-c6173db",
+  "pdbfixer_version": "unknown",
+  "numpy_version": "2.2.6",
+  "openmm_prefix": "/home/jilinan/miniforge3/envs/rfpeptides_pyrosetta/lib/python3.10/site-packages",
+  "platforms_registered": [
+    "CUDA",
+    "OpenCL",
+    "CPU",
+    "Reference"
+  ],
+  "platforms_loadable": [
+    "OpenCL",
+    "CPU",
+    "Reference"
+  ],
+  "platforms_available": [
+    "OpenCL",
+    "CPU",
+    "Reference"
+  ],
+  "platform_load_errors": {
+    "CUDA": "OpenMMException: Error loading CUDA module: CUDA_ERROR_UNSUPPORTED_PTX_VERSION (222)"
+  },
+  "platform_default": "Reference",
+  "cuda_compiled_version": "None",
+  "opencl_compiled_version": "None",
+  "cuda_compiled": false,
+  "cca": "x86_64",
+  "du_bytes": 227191285,
+  "install_log": "/home/jilinan/rfpeptides-baseline/logs/15_setup_openmm_20261123T042359Z.log",
+  "crystal_source": "repos/RFdiffusion/examples/input_pdbs/7zkr_GABARAP.pdb",
+  "forcefield": [
+    "amber14-all.xml",
+    "implicit/gbn2.xml"
+  ],
+  "note": "无需许可；dE_interaction 为固定构象相互作用能，非结合自由能，不可与 Rosetta dG_separated 比较"
+}

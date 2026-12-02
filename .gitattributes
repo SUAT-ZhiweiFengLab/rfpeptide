@@ -1,0 +1,5 @@
+# 锁定行尾：禁止 checkout/commit 时的 EOL 转换，
+# 保证 git blob 与本地文件 sha256 完全一致（CHECKSUMS.txt 逐字节校验依赖此点）。
+# results/ 下 CSV 为 CRLF 行尾（pandas/OpenMM 输出惯例），必须在字节层面原样保留。
+*.csv -text
+*.pdb -text

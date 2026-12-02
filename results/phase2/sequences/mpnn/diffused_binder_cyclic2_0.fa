@@ -1,0 +1,18 @@
+>diffused_binder_cyclic2_0, score=3.4879, global_score=1.8722, fixed_chains=['B'], designed_chains=['A'], model_name=v_48_020, git_hash=8907e6671bfbfc92303b5f79c4b5e6ce47cdef57, seed=37
+GGGGGGGGGGGG
+>T=0.1, sample=1, score=1.1722, global_score=1.6377, seq_recovery=0.2500
+GDTPYEKLLDGG
+>T=0.1, sample=2, score=1.1732, global_score=1.6208, seq_recovery=0.2500
+GETEYEKLLDGG
+>T=0.1, sample=3, score=1.2159, global_score=1.6764, seq_recovery=0.2500
+GDTPYEKQLDGG
+>T=0.1, sample=4, score=1.1862, global_score=1.6183, seq_recovery=0.2500
+GDTPYEKLLDGG
+>T=0.1, sample=5, score=1.2086, global_score=1.6258, seq_recovery=0.2500
+GKTEEEKKLDGG
+>T=0.1, sample=6, score=1.2137, global_score=1.6381, seq_recovery=0.2500
+GDTPYEKQLDGG
+>T=0.1, sample=7, score=1.1825, global_score=1.6423, seq_recovery=0.2500
+GDTEYEKLLDGG
+>T=0.1, sample=8, score=1.1105, global_score=1.6262, seq_recovery=0.1667
+DDDEYGKLLTGD

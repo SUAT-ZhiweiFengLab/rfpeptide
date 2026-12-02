@@ -1,0 +1,61 @@
+=== RFpeptides 基线环境快照 ===
+采集时间: 2026-11-14T22:04:10+08:00
+
+--- OS ---
+PRETTY_NAME="Ubuntu 24.04.4 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+6.14.0-27-generic
+
+--- GPU ---
+index, name, memory.total [MiB], compute_cap, driver_version
+0, NVIDIA RTX 5880 Ada Generation, 49140 MiB, 8.9, 580.173.02
+驱动 CUDA 上限: 13.0
+
+--- nvcc ---
+Cuda compilation tools, release 12.0, V12.0.140
+Build cuda_12.0.r12.0/compiler.32267302_0
+
+--- CPU / MEM ---
+nproc: 48
+               total        used        free      shared  buff/cache   available
+Mem:             251          88          16           0         167         162
+Swap:             15          15           0
+
+--- DISK ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1p2  3.6T  3.2T  275G  93% /
+
+--- gcc / git / net tools ---
+gcc (Ubuntu 11.5.0-1ubuntu1~24.04.1) 11.5.0
+git version 2.43.0
+GNU Wget 1.21.4 built on linux-gnu.
+curl 8.5.0 (x86_64-pc-linux-gnu) libcurl/8.5.0 OpenSSL/3.0.13 zlib/1.3 brotli/1.1.0 zstd/1.5.5 libidn2/2.3.7 libpsl/0.21.2 (+libidn2/2.3.7) libssh/0.10.6/openssl/zlib nghttp2/1.59.0 librtmp/2.3 OpenLDAP/2.6.10
+
+--- conda ---
+conda 26.1.0
+conda 25.11.1
+默认(miniforge3 per .bashrc/.zshrc): /home/jilinan/miniforge3
+
+# conda environments:
+#
+# * -> active
+# + -> frozen
+                         /home/jilinan/miniconda3
+                         /home/jilinan/miniconda3/envs/lung_env
+base                     /home/jilinan/miniforge3
+esmfold2                 /home/jilinan/miniforge3/envs/esmfold2
+gpcrdesign               /home/jilinan/miniforge3/envs/gpcrdesign
+helixfold3               /home/jilinan/miniforge3/envs/helixfold3
+openfold_env             /home/jilinan/miniforge3/envs/openfold_env
+                         /home/jilinan/projects/evopep/EvoPep_Release/.venv_evopep_gpu
+
+
+--- condarc ---
+show_channel_urls: true
+channels:
+  - https://mirrors.ustc.edu.cn/anaconda/cloud/conda-forge/
+  - https://mirrors.ustc.edu.cn/anaconda/pkgs/msys2/
+  - https://mirrors.ustc.edu.cn/anaconda/pkgs/r/
+  - https://mirrors.ustc.edu.cn/anaconda/pkgs/main/
+changeps1: true

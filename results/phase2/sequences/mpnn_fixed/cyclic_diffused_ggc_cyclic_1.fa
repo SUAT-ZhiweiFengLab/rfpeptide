@@ -1,0 +1,18 @@
+>cyclic_diffused_ggc_cyclic_1, score=3.9879, global_score=2.0886, fixed_chains=['B'], designed_chains=['A'], model_name=v_48_020, git_hash=8907e6671bfbfc92303b5f79c4b5e6ce47cdef57, seed=37
+GGCGGGGGGGGGGGGGGGGGGC
+>T=0.1, sample=1, score=1.0557, global_score=1.7200, seq_recovery=0.0000
+GGCMKEELNALPSVSTPASDSC
+>T=0.1, sample=2, score=1.0664, global_score=1.7185, seq_recovery=0.0000
+GGCMQELLNSLPSVSTPASSSC
+>T=0.1, sample=3, score=1.0545, global_score=1.7133, seq_recovery=0.0000
+GGCMRELLDALPSVSTPASPSC
+>T=0.1, sample=4, score=1.0584, global_score=1.7107, seq_recovery=0.0000
+GGCMKEMLDALPSNSTPASDSC
+>T=0.1, sample=5, score=1.0381, global_score=1.6846, seq_recovery=0.0000
+GGCMQEMLNALPSVSTPAHPSC
+>T=0.1, sample=6, score=1.0327, global_score=1.6718, seq_recovery=0.0000
+GGCMRELLDALPSNSTPASESC
+>T=0.1, sample=7, score=1.0640, global_score=1.7163, seq_recovery=0.0000
+GGCMQELLNALPSLKTPASSSC
+>T=0.1, sample=8, score=1.0566, global_score=1.6985, seq_recovery=0.0000
+GGCMQELLNSLPSVSTPAHPSC
